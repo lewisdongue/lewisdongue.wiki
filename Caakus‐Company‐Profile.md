@@ -9,7 +9,7 @@ Headquartered in Worms, Germany, with strategic operations scaling international
 
 | Corporate Attribute | Verified Data |
 | :--- | :--- |
-| **Legal Name** | Caakus Inc. / Caakus GmbH |
+| **Legal Name** | Caakus Inc.  |
 | **Founder & CEO** | Bryan Lewis Dongue Ndiffo |
 | **Headquarters** | Worms, Rhineland-Palatinate, Germany |
 | **Industry** | Consumer Tech, Social Media, Fintech, Web3 |
