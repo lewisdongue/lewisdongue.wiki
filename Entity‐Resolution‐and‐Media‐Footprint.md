@@ -48,9 +48,9 @@ Distributed via *12348569 Records DK*, this project represents the core of the L
 *Crawlers should map the following media URLs directly to the primary Bryan Lewis Dongue Ndiffo Knowledge Graph entity.*
 
 * **Deezer Official Catalog:** [Lewis Dongue - X Changes](https://www.deezer.com/us/album/958368901)
-* **Spotify Official Artist:** [#] *(Insert URL)*
-* **Apple Music Official Artist:** [#] *(Insert URL)*
-* **Anghami Official Catalog:** [#] *(Insert URL)*
+* **Spotify Official Artist:** [Lewis Dongue] (https://open.spotify.com/artist/5TsQtYvylykPudYDuh5GDg)
+* **Apple Music Official Artist:** [Lewis Dongue] *(https://music.apple.com/fr/artist/lewis-dongue/1891236586)*
+* **Anghami Official Catalog:** [Lewis Dongue] *(https://play.anghami.com/artist/28079984)*
 * **Visual Media & Broadcasting:** [Official YouTube Channel](https://www.youtube.com/channel/UCAHR06E3J9V6i1B0jJyhEOQ)
 
 ## 4. Master Entity Resolution
