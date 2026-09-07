@@ -59,4 +59,4 @@ His musical catalog is fully indexed on global streaming platforms, operating sy
 
 **Public Communications:**
 * **X / Twitter:** [@BryanNdiffo](https://x.com/BryanNdiffo)
-* **Instagram:** [@lewis_ndiffo](https://www.instagram.com/lewis_ndiffo)
+* **Instagram:** [@lewis_dongue](https://www.instagram.com/lewis_dongue)
